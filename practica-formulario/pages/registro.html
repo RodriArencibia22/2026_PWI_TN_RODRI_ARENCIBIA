@@ -14,7 +14,7 @@
         <div>
             <!-- Label se usa para describir que debe ingresarse en un campo -->
              <!-- los campos deben estar divididos entre si por medio de div, los div son etiquetas que te permite generar bloques -->
-            <label for="fullname">Nombre completo:</label>
+            <label for="fullname">Nombre completo:</label>     <!-- el input es la etiqueta para designarle un campo (en este caso de texto) al usuario. es el tipo de dato que se ingresara. y el "for del label debe ser el mismo que el del input, debe relacionarse con un id en input". el placeholder sirve para darle un texto de fondo al input, por ejemplo "jose perez" donde tienen que poner el nombre es como la sugerencia en gris en el campo -->
             <input type="text" id="fullname" placeholder="Joe doe">
         </div>
         <div>
@@ -25,7 +25,7 @@
             <label for="pais">Selecciona el pais:</label>
             <select id="pais">
                 
-                <option value="AR">Argentina</option>
+                <option value="AR">Argentina</option>  <!-- el value es ese "ar", es la forma en que se guardan valores en la base de deatos-->
                 <option value="BR">Brasil</option>
                 <option value="CO">Colombia</option>
                 <option value="CL">Chile</option>
@@ -36,7 +36,7 @@
 
         <div>
             <label for="descripcion">Ingrese una descripcion:</label>
-            <textarea id="descripcion" rows="10" cols="6"></textarea>
+            <textarea id="descripcion" rows="10" cols="6"></textarea> <!-- el text area es un campo para hacer un texto muy extenso, por ejemplo escribir una opinion. el rows son cautnas filas le admitis y las cols son loas columnas -->
         </div>
         <button type="submit">Enviar</button>
     </form>
