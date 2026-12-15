@@ -1,0 +1,161 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+.padre{
+    background-color: greenyellow;
+    height: 100vh;/* viewportheight, 100 vh = 100% de la altura del viewport */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-between; 
+    align-items: center;
+    gap: 40px;
+}
+
+
+.hijo{
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    border: 1px;
+}
+
+.hijo-1{
+    background-color: red;
+}
+.hijo-2{
+    background-color: blue;
+}
+.hijo-3{
+    background-color: rgb(121, 121, 11);
+}
+
+/* 
+Flexbox
+Es una tecnologia de CSS que nos permite ajustar los elementos de la pantalla
+Se basa en el principio fundamental de "Un padre ordenando a sus hijos"
+Es una tecnologia UNIDIMENSIONAL:
+    Los hijos se ordenan horizontalmente: ROW
+    Los hijos se ordenan verticalmente: COLUMN
+
+Para activar flexbox sobre un padre simplemente debemos marcar en el padre que su display sea: flex;
+Al ser una flexbox tanto el elemento en si como sus hijos directos dejan se ser alcanzados por las reglas naturales del display (inline, inline-block, block)
+
+La flexbox por defecto tiene 
+    flex-direction: row;
+    justify-content: start;
+    aling-items: start;
+    gap: 0;
+
+LAS PROPIEDADES DE FLEXBOX SOLO TIENEN SENTIDO EN FLEXBOX. Por ende siempre hay que que poner primero flex 
+*/
+/* la abreviacion para el comentario es ctrl + } */
+header{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+/* justify content es lo que permite mover a los hijos en un cierto eje. (lo alinea segun si estan start, end o center. en este eje funciona con el ejev ertical*/
+/* align items es lo mismo pero funciona con el otro eje, el horizontal */
+    height: 70px;
+    background-color: black;
+    color: white;
+    padding: 0 16px;
+    font-family: sans-serif;
+}
+
+
+
+a{
+    color: white;
+    text-decoration: none;
+    
+    padding: 10px 14px;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+/* hover es un estado del elemento, representa cuando el usuario tiene su mouse encima del elemento. cuando pasas con el mouse por encima de un elemento (en este caso las anclas) que el elemento cambie (en este caso se subraya). Y el transform scale le da un tamaño en escala */
+nav a:hover{
+    text-decoration: 1px solid white underline;
+    /* font-size: 18px; */
+    transform: scale(1.1);
+    background-color: #1f0d4e;
+    cursor: pointer;
+
+    transition: 300ms linear;
+}
+
+.bi-database{
+    font-size: 24px;
+    color: #7b33ff;
+}
+
+.bi-arrow-right-short{
+    font-size: 24px;
+    transform: rotate(-45deg);
+}
+
+
+
+/* 
+SERVICIOS
+*/
+
+.services{
+    background-color: #5632C0;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.services h2{
+    color: white;
+    font-size: 32px;
+}
+
+.services-cards-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* aca antes habia un ancho determinado, que si se le saca y tiene la directiva correcta, se acomodan en tamaño de forma equitativa */
+}
+
+.service-card{
+    height: 324px;
+    background-color: #11072A;
+    border-radius: 10px;
+    padding: 24px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.service-card:hover{
+    transform: scale(1.05);
+}
+
+.service-card-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+/*
+Las transiciones sirven para que el cambio de valores de un punto A a un punto B sea mas suave
+
+*/
