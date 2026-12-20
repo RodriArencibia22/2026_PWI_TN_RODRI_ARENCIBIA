@@ -18,7 +18,7 @@ Box modeling: propiedades que manejan las cajas de los elementos
 
 
 /* Selector universal, llama a todos los elementos de la pagina */
-/* Normalizacion del CSS */
+/* Normalizacion del CSS (hace que se quiten los estilos por defecto y le quedan los que yo codeo) */
 *{
     box-sizing: border-box;
     padding: 0;
@@ -47,6 +47,7 @@ Box modeling: propiedades que manejan las cajas de los elementos
     width: 200px;
     /* El alto de la caja */
     height: 200px;
+    
    
     /* 
     cuando seteamos ancho y alto ese ancho y alto es hacia la caja de contenido POR DEFECTO
@@ -76,15 +77,17 @@ Box modeling: propiedades que manejan las cajas de los elementos
         300px 0 10px 0px black
     ;
 }
-
+/* el box-sizing boder box lo que ahce es que el calculo final del ancho y alto sea teomado como la caja final y que no se modifique ni por el padding ni por el borde */
 .caja-creadapormi{
     width: 500px;
     height: 200px;
     background-color: red;
     display: block;
     padding-left: 30px;
-    border: 4px solid black;
+    border: 3px solid black;
     border-radius: 10px;
+    margin-left: 30px;
+    box-sizing: border-box;
 }
 
 /* body{
@@ -97,7 +100,7 @@ En css los elementos pueden ser:
     en linea (inline):
         - NO permite modificar dimensiones (ancho y alto)
         - ocupa solo su contenido
-        - permite alineamiento (un elemento aldado del otro si hay espacio)
+        - permite alineamiento (un elemento al lado del otro si hay espacio)
 
         EJEMPLO: a, span, label
 
@@ -123,8 +126,10 @@ a{
 }
 
 button{
-    width: 100px;
+    width: 300px;
     height: 100px;
     display: block;
+    background-color: rgb(137, 139, 139);
+    border-radius: 10px;
      
 }

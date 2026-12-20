@@ -39,7 +39,7 @@ Texto:
     - color: Color de un texto
     - word-spacing: espaciado entre palabras
     - letter-spacing: Espaciado entre letras
-    - line-height: Altura de linea (interlineado)
+    - line-height: Altura de linea (interlineado) (entre reng)
     - text-align: Alineamento de texto
     - font-family: Fuente (familia de fuente)
     - font-weight: Peso de la fuenta (que tan negrita o liviana es la fuente). Depende 100% de cada fuente
@@ -58,7 +58,7 @@ Texto:
    /*  word-spacing: 30px;
     letter-spacing: 10px; */
     text-align: center;
-   /*  font-family: Verdana, Geneva, Tahoma, sans-serif; */
+   /*  font-family: Verdana, Geneva, Tahoma, sans-serif; se le pone varias como secundaria. siempre va por la primera opcion, si la opcion no esta, entonces va a la b y asi sucesivamente. esto se hace asi por si la web/navegador no lo soporta.*/
     font-family: "Poppins", sans-serif;
     font-weight: 400;
 
@@ -77,6 +77,7 @@ Texto:
 p{
     /* line-height: 80px; */
     text-align: justify;
+
+/* hay una pagina que es google search console que te dice cuantos clics tiene la pagina y te la puntua respecto del rendimiento y como la veo el SEO */
 }
 
-Falta 1:26 de la clase 5
